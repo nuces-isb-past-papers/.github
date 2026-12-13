@@ -12,3 +12,7 @@
 # [FAST School of Management Past Papers](https://github.com/nuces-isb-past-papers/fsm-past-papers)
 
 Visit Wondar website to easily find past papers: https://www.wondar.site
+
+## 🧰 Other tools by FASTians
+
+- [Flextension](https://github.com/noumanh11/flextension): a free, open-source add-on for the Flex portal. It shows your real grand total, where you stand in class, how many classes you can still miss, and the GPA you need. Works on laptop, Android and iPhone. Unofficial; all data stays on your device.
